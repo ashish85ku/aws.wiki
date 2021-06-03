@@ -1,0 +1,1 @@
+[Setup IAM Account](https://github.com/ashish85ku/aws/wiki/Setup-Amazon-IAM-Account)
