@@ -5,7 +5,7 @@
 * Multiple location for failover handling.
 * Automatic load balancing . 
 
-#Services 
+# Services 
 * Amazon S3
 * EC2 
 * Amazon EBS 
