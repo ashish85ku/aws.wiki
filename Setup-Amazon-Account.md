@@ -16,13 +16,13 @@
 ![](https://github.com/ashish85ku/aws/blob/main/iam_create/6.PNG)
 
 * Select both access type  programmatic and console access
-![](https://github.com/ashish85ku/aws/blob/main/iam_create/7.PNG)
+![](https://github.com/ashish85ku/aws/blob/main/iam_create/7.png)
 
 * Allocate group to User
-![](https://github.com/ashish85ku/aws/blob/main/iam_create/8.PNG)
+![](https://github.com/ashish85ku/aws/blob/main/iam_create/8.png)
 
 * Add tag for now keep it blank
-![](https://github.com/ashish85ku/aws/blob/main/iam_create/9.PNG)
+![](https://github.com/ashish85ku/aws/blob/main/iam_create/9.png)
 
 * Check the details and Create User
-![](https://github.com/ashish85ku/aws/blob/main/iam_create/10.PNG)
+![](https://github.com/ashish85ku/aws/blob/main/iam_create/10.png)
