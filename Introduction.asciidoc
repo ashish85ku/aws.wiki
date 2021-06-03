@@ -36,4 +36,6 @@
 * ECS
 * RDS
 
+*https://github.com/ashish85ku/aws/wiki/Setup-Amazon-IAM-Account[Setup IAM Account]*
+
 
