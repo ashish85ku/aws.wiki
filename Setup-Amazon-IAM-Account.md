@@ -26,3 +26,5 @@
 
 * Check the details and Create User
 ![](https://github.com/ashish85ku/aws/blob/main/iam_create/10.png)
+
+[Next->IAM Create Main GUI Options](https://github.com/ashish85ku/aws/wiki/IAM-Create-Main-Options)
