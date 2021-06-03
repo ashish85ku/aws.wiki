@@ -11,5 +11,6 @@
 * Amazon EBS 
 * ELB
 * ECS
+* RDS
 
 
