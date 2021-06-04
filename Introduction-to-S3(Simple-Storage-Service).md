@@ -11,4 +11,4 @@
 * Name of the bucket should be unique across all AWS Accounts.
 * bucket name should be valid according to URL convention.
 * If Object lock is enable the versioning of the object should be there. 
-* 
+---
