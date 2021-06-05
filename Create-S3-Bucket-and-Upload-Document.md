@@ -20,21 +20,23 @@
 ![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Bucket%20Creation%20Step%20by%20step/1.PNG)
 * Select the bucket where you want to upload the document enter into bucket
 * Click on upload or you can do drag and drop
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/2.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/2.PNG)
 * Click on add files 
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/3.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/3.PNG)
 * Upload the file and select attributes 
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/4.PNG
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/5.PNG
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/6.PNG
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/7.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/4.PNG)
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/5.PNG)
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/6.PNG)
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/7.PNG)
 * Select the Storage Type
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/8.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/8.PNG)
 * Server Side encryption Setting
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/9.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/9.PNG)
 * Define tags
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/10.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/10.PNG)
 * File Uploaded
-https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/12.PNG
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/12.PNG)
+
+
 
 
