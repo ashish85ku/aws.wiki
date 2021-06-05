@@ -15,5 +15,17 @@
 ![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Bucket%20Creation%20Step%20by%20step/7.PNG)
 
 
-# Upload file In bucket
+# Upload file In bucket Step by Step
+* Search S3 in AWS Console.
+![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Bucket%20Creation%20Step%20by%20step/1.PNG)
+* Select the bucket where you want to upload the document enter into bucket
+* Click on upload or you can do drag and drop
+* Click on add files 
+* Upload the file and select attributes 
+* Select the Storage Type
+* Server Side encryption Setting
+* Define tags
+* File Uploaded
+
+
 
