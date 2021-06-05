@@ -38,5 +38,5 @@
 ![S3 Search](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/S3%20Upload%20Document/12.PNG)
 
 
-[S3-Properties-Of-Bucket](https://github.com/ashish85ku/aws/wiki/S3-Properties-Of-Bucket)
+[Next->S3-Properties-Of-Bucket](https://github.com/ashish85ku/aws/wiki/S3-Properties-Of-Bucket)
 
