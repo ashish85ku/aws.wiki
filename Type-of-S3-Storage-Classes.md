@@ -8,7 +8,12 @@
 
 ## Type of Storage Classes
 1) Standard - frequent . >= 3 AZs
-2) Standard IA- Infrequent Access (backup for disaster recovery) and long lived.
-3) One Zone IA- Infrequent Access (Thumbnail and can be recreated) and long lived and non critical data.
-4) 
+2) Standard IA- Infrequent Access (backup for disaster recovery) and long lived., >=3 AZ
+3) One Zone IA- Infrequent Access (Thumbnail and can be recreated) and long lived and non critical data.,1 AZ
+4) Intelligent Tiering- long lived data with changing or unknown access pattern. >=3 AZ\
+5) Glacier - Archival data will be minutes to hrs. >=3
+6) Glacier Deep Archive- Data rarely retrieved .data retrieved in hrs, >=3
+
+### Comparison of storage classes 
+
 
