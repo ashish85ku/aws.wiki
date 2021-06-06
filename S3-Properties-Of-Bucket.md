@@ -7,3 +7,12 @@
 ## Server Access Logs
 * Do not enable this there is heavy implication on cost. 
 ### Enable Access Logs and Check properties.
+
+### Enable Object Lock
+
+### AWS S3 Tags.
+* Tags can be assigned to most aws resources. 
+* Can be used for automation ,security(policies),cost tracking etc.
+* Key Value pair applied to S3 Objects Environment=Dev,Classification=secure,Project=A.
+* Can be used to create lifecycle policies. 
+* Can be updated continuously during lifecycle of object.
