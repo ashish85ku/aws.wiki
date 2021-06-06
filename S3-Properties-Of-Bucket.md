@@ -3,6 +3,8 @@
 * Protect Accidental Deletion 
 * Versioning is optional at bucket level. by default it is disabled
 * when we enable the versioning of non version bucket all object version will be null . 
+* Versioning can't be implemented at individual object level. 
+
 ### Enable Versioning and Check Properties
 ## Server Access Logs
 * Do not enable this there is heavy implication on cost. 
