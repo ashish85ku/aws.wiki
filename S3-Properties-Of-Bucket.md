@@ -16,3 +16,17 @@
 * Key Value pair applied to S3 Objects Environment=Dev,Classification=secure,Project=A.
 * Can be used to create lifecycle policies. 
 * Can be updated continuously during lifecycle of object.
+
+## Transfer Acceleration
+* Sometime the transfer is faster from the edge node . 
+* It is a paid service.
+
+
+## Requester Pay
+
+## S3 Event Notification
+* Configure Notification when Certain Event Happens. 
+* Event Source -> Object Creation,Object Removal,RRS (REDUCE Redundency Storage) event.
+* Replication between buckets. 
+* Event Destination will be - SNS Topic ,SQS Queue, Lamda Fuction.
+*
