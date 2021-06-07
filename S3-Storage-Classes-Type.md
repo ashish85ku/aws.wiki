@@ -20,4 +20,6 @@
 ## Comparison of storage classes 
 ![Storage Classes](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/storageclasses/comparision.PNG)
 
+[Storage lifecycle management](https://github.com/ashish85ku/aws/wiki/S3-Storage-Life-Cycle-Management)
+
 
