@@ -6,6 +6,18 @@
 * Versioning can't be implemented at individual object level. 
 
 ### Enable Versioning and Check Properties
+* Click Properties Of the bucket and press edit for Bucket Versioning  
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/versioning/BucketVersion1.PNG)
+* Select and Enable versioning in the bucket
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/versioning/BucketVersion2.PNG)
+* Check the properties of the object and see the version it is null
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/versioning/BucketVersion3.PNG)
+* Upload the updated file again the the bucket with same name .
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/versioning/BucketVersion4.PNG)
+* Check the Version of new file uploaded
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/versioning/BucketVersion6.PNG)
+
+
 ## Server Access Logs
 * Do not enable this there is heavy implication on cost. 
 ### Enable Access Logs and Check properties.
