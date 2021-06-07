@@ -20,4 +20,4 @@
 
 ---
 
-[S3 Bucket Creation and Upload file](https://github.com/ashish85ku/aws/wiki/Create-S3-Bucket-and-Upload-Document)
+[S3 Bucket Creation and Upload file](https://github.com/ashish85ku/aws/wiki/S3--Create-Bucket-and-Upload-Document)
