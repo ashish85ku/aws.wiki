@@ -20,7 +20,20 @@
 
 ## Server Access Logs
 * Do not enable this there is heavy implication on cost. 
+* List of logs which are created is heavy.
+
 ### Enable Access Logs and Check properties.
+* Select Properties of the bucket and click edit. 
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/accesslog/1.PNG)
+* Enable the Log and Select the Bucket where Logs will be stored 
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/accesslog/2.PNG)
+* Enable the ACL in permission "S3 log delivery Group"
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/accesslog/3.PNG)
+* Enable the ACL in permission "S3 log delivery Group" check 2 screenshot below
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/accesslog/4.PNG)
+![](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/accesslog/5.PNG)
+
+
 
 ### Enable Object Lock
 
