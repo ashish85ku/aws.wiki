@@ -14,6 +14,10 @@
 5) Glacier - Archival data will be minutes to hrs. >=3
 6) Glacier Deep Archive- Data rarely retrieved .data retrieved in hrs, >=3
 
-### Comparison of storage classes 
+## Storage class transition 
+![transition model](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/storageclasses/storageclasstransitionmodel.PNG)
+
+## Comparison of storage classes 
+![Storage Classes](https://github.com/ashish85ku/aws/blob/main/s3bucket_update/bucketproperties/storageclasses/comparision.PNG)
 
 
