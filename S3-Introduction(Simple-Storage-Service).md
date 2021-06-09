@@ -7,6 +7,7 @@
 * S3 Service is a global service and can be at any region buckets should be region specific. 
 * Static Website hosting
 * Objects in S3 provide eventual consistency
+* Support 3,500 TPS add data and 5500 to retrieve data
 
 
 # S3 Bucket 
