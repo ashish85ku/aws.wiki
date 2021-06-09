@@ -8,7 +8,7 @@
 * Static Website hosting
 * Objects in S3 provide eventual consistency
 * Support 3,500 TPS add data and 5500 to retrieve data
-
+* object prefix is imp to use to increase performance and support in various configuration.
 
 # S3 Bucket 
 * Bucket is fundamental container in S3 
