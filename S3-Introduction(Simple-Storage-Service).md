@@ -6,6 +6,7 @@
 * Store all Type of Files text binary backup archive. 
 * S3 Service is a global service and can be at any region buckets should be region specific. 
 * Static Website hosting
+* Objects in S3 provide eventual consistency
 
 
 # S3 Bucket 
