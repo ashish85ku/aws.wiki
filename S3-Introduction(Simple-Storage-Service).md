@@ -19,6 +19,10 @@
 * Max object size is 5 TB. 
 * Note there is no sub bucket or folder concept in s3 everything is key. 
 
+# Pricing At high level
+* Cost storage per gb, reterival per gb, monthly tearing fee for intelligent tiering,data transfer fee.
+* Data transfer to S3, S3 to cloudfront, S3 to service in same region. 
+
 ---
 
 [S3 Bucket Creation and Upload file](https://github.com/ashish85ku/aws/wiki/S3--Create-Bucket-and-Upload-Document)
