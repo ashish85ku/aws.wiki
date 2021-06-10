@@ -35,6 +35,7 @@
 * ELB
 * ECS
 * RDS
+* Elastic Load Balancing
 
 
 *https://github.com/ashish85ku/aws/wiki/Setup-Amazon-IAM-Account[Next->Setup IAM Account]*
